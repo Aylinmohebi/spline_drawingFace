@@ -16,9 +16,9 @@ This project implements a 3D facial surface reconstruction using **Cubic Spline 
 - Matplotlib (`mplot3d`)
 
 ## 📂 Project Structure
-├── main.py # Main script (data + interpolation + plotting)
-├── README.md
-└── requirements.txt
+-├── main.py # Main script (data + interpolation + plotting)
+-├── README.md
+-└── requirements.txt
 
 
 ## 🚀 Usage
@@ -28,7 +28,7 @@ pip install requirements.txt
 2.Run it
 python main.py
 
-📊 How it Works
+##📊 How it Works
 Data Extraction: 2D profile points are extracted from images of a face at different angles.
 
 Cubic Spline: Each profile is interpolated using CubicSpline from SciPy.
@@ -37,10 +37,10 @@ Angular Interpolation: The profiles are interpolated across angles (0° to 180°
 
 3D Plot: The resulting surface is plotted using Matplotlib's plot_surface.
 
-📈 Output
+##📈 Output
 The script generates a 3D surface plot of the reconstructed face, viewable from different angles.
 
-👤 Author
+##👤 Author
 Aylin Mohebi
 
 📝 License
