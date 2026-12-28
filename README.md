@@ -23,7 +23,6 @@ This project implements a 3D facial surface reconstruction using **Cubic Spline 
 
 ## 🚀 Usage
 1. Install dependencies:
-```bash
 pip install requirements.txt
 
 2.Run it
